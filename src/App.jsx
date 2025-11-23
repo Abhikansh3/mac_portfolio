@@ -1,12 +1,13 @@
 
 import './App.css'
-import Navbar from './components/Navbar'
+import { Navbar , Welcome } from './components'
 function App() {
 
 
   return (
     <div>
       <Navbar></Navbar>
+      <Welcome/>
     </div>
   )
 }
